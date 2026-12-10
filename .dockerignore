@@ -7,7 +7,6 @@ mvnw
 mvnw.cmd
 .env
 .env.*
-!.env.example
 data/
 node_modules/
 package.json
