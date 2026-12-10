@@ -35,5 +35,4 @@ build/
 ### Secrets & local data ###
 .env
 .env.*
-!.env.example
 data/
